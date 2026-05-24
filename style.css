@@ -1,0 +1,64 @@
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.cell {
+  width: 90px;
+  height: 90px;
+  font-size: 35px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 15px;
+  border: none;
+  background: #e0e0e0;
+  transition: 0.2s;
+}
+
+.cell:hover {
+  background: #d1d1d1;
+  transform: scale(1.05);
+}
+
+/* Winning highlight */
+.win {
+  background: #00c853 !important;
+  color: white;
+}
+
+#status {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.reset {
+  padding: 10px 20px;
+  background: #ff5252;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.reset:hover {
+  background: #e04848;
+}
